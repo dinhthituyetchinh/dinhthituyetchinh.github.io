@@ -1,7 +1,7 @@
-//Admob
+# Admob
 google.com, pub-1621945839614487, DIRECT, f08c47fec0942fa0
 
-//Start.io
+# Start.io
 start.io, 112773970, DIRECT
 pubnative.net, 1007349, RESELLER, d641df8625486a7b
 pubmatic.com, 166063, RESELLER, 5d62403b186f2ace
